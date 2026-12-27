@@ -16527,3 +16527,16 @@ Frame9=data/interface/Bag4B/Num9.dds
 FrameAmount=1
 Frame0=data/main/DialogMpcGoods4B.dds
 
+[Map_Dot4B]
+FrameAmount=5
+Frame0=data/interface/Map4B/Dot0.dds
+Frame1=data/interface/Map4B/Dot1.dds
+Frame2=data/interface/Map4B/Dot2.dds
+Frame3=data/interface/Map4B/Dot3.dds
+Frame4=data/interface/Map4B/Dot4.dds
+
+[Map_Eye4B]
+FrameAmount=2
+Frame0=data/interface/Map4B/Eye0.dds
+Frame1=data/interface/Map4B/Eye1.dds
+
